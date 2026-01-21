@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Shortly URL shortening API Challenge</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body class="overflow-x-hidden">
+    <div class="top p-10 justify-center flex flex-col">
+      <div class="toptop flex items-center justify-between">
+        <div class="top0 flex items-center gap-6">
+          <img class="" src="logo.svg" />
+          <div class="top1 flex gap-5 text-gray-500 font-semibold">
+            <p>Features</p>
+            <p>Pricing</p>
+            <p>Resources</p>
+          </div>
+        </div>
+        <div class="top2 flex gap-6">
+          <p class="text-gray-500 font-semibold">Login</p>
+          <button
+            class="bg-blue-300 w-20 rounded-full text-white font-semibold"
+          >
+            Sign Up
+          </button>
+        </div>
+      </div>
+      <div class="center md:flex md:flex-row flex-col mt-20 justify-center">
+        <div class="center1 flex flex-col gap-6 md:w-[400px]">
+          <p class="font-bold text-5xl">More than just shorter links</p>
+          <p class="text-gray-500">
+            Build your brand’s recognition and get detailed insights on how your
+            links are performing.
+          </p>
+          <button
+            class="bg-blue-300 w-32 rounded-full text-white font-semibold"
+          >
+            Get Started
+          </button>
+        </div>
+        <div class="center2">
+          <img class="" src="illustration-working.svg" />
+        </div>
+      </div>
+      <div class="boxx flex justify-center pt-10">
+        <div
+          class="box relative bg-purple-950 md:w-[1100px] h-[130px] rounded-lg justify-center flex"
+        >
+          <img
+            class="absolute w-[1100px] h-[130px] rounded-lg"
+            src="bg-shorten-desktop.svg"
+          />
+          <div class="text flex md:flex-row flex-col items-center gap-5">
+            <p
+              class="relative text-gray-600 bg-white md:w-[600px] h-10 rounded-lg flex items-center pl-10"
+            >
+              Shorten a link here...
+            </p>
+            <p
+              class="relative bg-blue-300 w-32 h-10 rounded-lg text-white font-semibold flex items-center justify-center"
+            >
+              Shorten It!
+            </p>
+          </div>
+        </div>
+      </div>
+      <h1 class="font-bold text-4xl flex justify-center mt-28">
+        Advanced Statistics
+      </h1>
+      <p class="text-gray-500 flex justify-center items-center">
+        Track how your links are performing across the web with our advanced
+        statistics dashboard.
+      </p>
+      <div class="carts flex md:flex-row flex-col gap-10 justify-center">
+        <div
+          class="caart rounded-lg mt-12 relative bg-purple-100 md:w-[300px] md:h-[200px] z-0"
+        >
+          <img
+            class="bg-purple-950 absolute z-10 -mt-5 ml-5 rounded-full"
+            src="icon-brand-recognition.svg"
+          />
+          <p class="pl-4 pt-10 font-semibold">Brand Recognition</p>
+          <p class="pl-4 pt-3 text-gray-500">
+            Boost your brand recognition with each click. Generic links don’t
+            mean a thing. Branded links help instil confidence in your content.
+          </p>
+        </div>
+        <div
+          class="caart rounded-lg mt-12 relative bg-purple-100 md:w-[300px] md:h-[200px] z-0"
+        >
+          <img
+            class="bg-purple-950 absolute z-10 -mt-5 ml-5 rounded-full"
+            src="icon-detailed-records.svg"
+          />
+          <p class="pl-4 pt-10 font-semibold">Detailed Records</p>
+          <p class="pl-4 pt-3 text-gray-500">
+            Gain insights into who is clicking your links. Knowing when and
+            where people engage with your content helps inform better decisions.
+          </p>
+        </div>
+        <div
+          class="caart rounded-lg mt-12 relative bg-purple-100 md:w-[300px] md:h-[200px] z-0"
+        >
+          <img
+            class="bg-purple-950 absolute z-10 -mt-5 ml-5 rounded-full"
+            src="icon-fully-customizable.svg"
+          />
+          <p class="pl-4 pt-10 font-semibold">Fully Customizable</p>
+          <p class="pl-4 pt-3 text-gray-500">
+            Improve brand awareness and content discoverability through
+            customizable links, supercharging audience engagement.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="purple relative bg-purple-950 h-[200px]">
+      <img class="absolute h-[200px] w-full" src="bg-boost-desktop.svg" />
+      <div
+        class="text relative flex flex-col justify-center items-center pt-10 gap-5"
+      >
+        <p class="font-bold text-4xl text-white">Boost your links today</p>
+        <button class="bg-blue-300 w-32 rounded-full text-white font-semibold">
+          Get Started
+        </button>
+      </div>
+    </div>
+    <div
+      class="footer bg-purple-950 text-white flex md:flex-row md:h-[300px] justify-center md:justify-start flex-col h-[600px] gap-10 p-10"
+    >
+      <div class="img">
+        <img class="" src="logo.svg" />
+      </div>
+      <div class="foot flex flex-col gap-3">
+        <p class="font-semibold">Features</p>
+        <p class="text-gray-300">Link Shortening</p>
+        <p class="text-gray-300">Branded Links</p>
+        <p class="text-gray-300">Analytics</p>
+      </div>
+      <div class="foot flex flex-col gap-3">
+        <p class="font-semibold">Features</p>
+        <p class="text-gray-300">Link Shortening</p>
+        <p class="text-gray-300">Branded Links</p>
+        <p class="text-gray-300">Analytics</p>
+      </div>
+      <div class="foot flex flex-col gap-3">
+        <p class="font-semibold">Features</p>
+        <p class="text-gray-300">Link Shortening</p>
+        <p class="text-gray-300">Branded Links</p>
+        <p class="text-gray-300">Analytics</p>
+      </div>
+    </div>
+    <!-- Login
+ 
+
+  Boost your brand recognition with each click. Generic links don’t 
+  mean a thing. Branded links help instil confidence in your content.
+
+  Detailed Records
+
+  Gain insights into who is clicking your links. Knowing when and where 
+  people engage with your content helps inform better decisions.
+
+  Fully Customizable
+
+  Improve brand awareness and content discoverability through customizable 
+  links, supercharging audience engagement.
+
+  Boost your links today
+
+  Get Started
+
+  Features
+
+  Link Shortening
+  Branded Links
+  Analytics
+
+  Resources
+
+  Blog
+  Developers
+  Support
+
+  Company
+
+  About
+  Our Team
+  Careers
+  Contact
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>-->
+  </body>
+</html>
